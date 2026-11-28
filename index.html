@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Gabriel Ruiz | Cloud & DevOps</title>
+
+    <!-- Cargar el tema antes de mostrar la página -->
+    <script>
+        try {
+            const theme = localStorage.getItem("theme");
+
+            document.documentElement.dataset.theme =
+                theme === "light" ? "light" : "dark";
+
+        } catch (error) {
+            document.documentElement.dataset.theme = "dark";
+        }
+    </script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>GR | CLOUD</h2>
+
+        <nav>
+            <a href="#inicio" data-i18n="navHome">
+                Inicio
+            </a>
+
+            <a href="#proyectos" data-i18n="navProjects">
+                Proyectos
+            </a>
+
+            <a href="#formacion" data-i18n="navEducation">
+                Formación
+            </a>
+        </nav>
+
+        <div class="header-controls">
+
+            <button id="language-toggle" type="button"
+                    aria-label="Cambiar idioma a inglés">
+                EN
+            </button>
+
+            <button id="theme-toggle" type="button">
+                ☀ Modo claro
+            </button>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section id="inicio">
+
+            <p data-i18n="student">
+                ESTUDIANTE DE INGENIERÍA INFORMÁTICA
+            </p>
+
+            <h1 data-i18n="heroTitle">
+                Construyendo mi futuro en la nube.
+            </h1>
+
+            <h2>AWS | Cloud Computing | DevOps</h2>
+
+            <p data-i18n="heroDescription">
+                Infraestructura, arquitectura Cloud
+                y automatización.
+            </p>
+
+            <a href="https://github.com/G4brielX0">
+                GitHub
+            </a>
+
+            <a href="https://www.linkedin.com/in/alvaro-gabriel-ruiz-romero-4510a2212/">
+                LinkedIn
+            </a>
+
+        </section>
+
+        <section id="proyectos">
+
+            <h2 data-i18n="projectsTitle">
+                Mis proyectos
+            </h2>
+
+            <article>
+                <h3>AWS Cloud Portfolio</h3>
+
+                <p data-i18n="projectStatus">
+                    Estado: En desarrollo
+                </p>
+            </article>
+
+        </section>
+
+        <section id="formacion">
+
+            <h2 data-i18n="educationTitle">
+                Formación académica
+            </h2>
+
+            <p data-i18n="degree">
+                Ingeniería Informática - UNIR
+            </p>
+
+            <p data-i18n="diploma">
+                Diplomado en Analítica de Datos - 160 horas
+            </p>
+
+            <p data-i18n="leadership">
+                Certificado de Liderazgo MIU - 45 horas
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Gabriel Ruiz Romero | Cloud & DevOps</p>
+
+        <p data-i18n="footerText">
+            Diseñado para el futuro.
+        </p>
+    </footer>
+
+    <script src="script.js?v=2"></script>
+
+</body>
+</html>
